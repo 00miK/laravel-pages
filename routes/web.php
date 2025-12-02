@@ -1,0 +1,7 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PageController;
+
+Route::get('/', [PageController::class, 'accueil'])->name('accueil');
+Route::get('/a-propos', [PageController::class, 'apropos'])->name('apropos');
